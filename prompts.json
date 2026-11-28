@@ -1,6 +1,25 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "prompts": [
+  {
+   "id": "break-down-how-any-brand-makes-money-1128",
+   "date": "2026-11-28",
+   "title": "Break down how any brand makes money",
+   "summary": "A 5-line map of who pays, for what, and the main costs",
+   "category": "Side hustles",
+   "reel": "https://www.instagram.com/reel/DgS1qAHMwLA/",
+   "reel_title": "How any brand makes money",
+   "prompt": "Break down how [brand] makes money for a beginner. List its main products, who pays for each, its biggest costs, and how it keeps customers. Then name 1 idea a small online business with [my skill] could copy. Use simple words, and say clearly if you're unsure of a fact or number.",
+   "examples": {
+    "brand": "Spotify",
+    "my skill": "video editing"
+   },
+   "then": [
+    "Now do the same for a smaller rival and compare the two."
+   ],
+   "tip": "Check the brand's pricing page or public annual report to confirm the facts the AI gives you.",
+   "media_id": "18655570111036842"
+  },
   {
    "id": "first-digital-product-launch-checklist-1127",
    "date": "2026-11-27",
