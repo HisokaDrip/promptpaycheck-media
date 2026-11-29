@@ -1,6 +1,25 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "prompts": [
+  {
+   "id": "stress-test-your-plan-to-quit-1129",
+   "date": "2026-11-29",
+   "title": "Stress-test your plan to quit",
+   "summary": "Your runway in months, risks to check, and a gap to close",
+   "category": "Money safety",
+   "reel": "https://www.instagram.com/reel/DgVeFieBrnG/",
+   "reel_title": "The 30-minute test before you quit your job",
+   "prompt": "Act as a cautious personal finance coach. I'm thinking of quitting my job. My monthly costs are [monthly costs] and my savings are [savings]. Work out my runway in months, a safe 6-month target, and the gap. List 5 risks I may miss, such as health cover, tax, notice period and debt payments. Give me a 30-day test plan. Say when you're unsure of a fact or fee.",
+   "examples": {
+    "monthly costs": "$2,400 a month",
+    "savings": "$6,000"
+   },
+   "then": [
+    "Now redo it if my costs drop 15% and I keep a part-time job."
+   ],
+   "tip": "Use real figures from your bank statement, and check tax and health rules with an official source.",
+   "media_id": "17959301910290691"
+  },
   {
    "id": "break-down-how-any-brand-makes-money-1128",
    "date": "2026-11-28",
