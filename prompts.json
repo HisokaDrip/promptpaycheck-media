@@ -1,6 +1,26 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "prompts": [
+  {
+   "id": "check-a-business-idea-in-2-minutes-1130",
+   "date": "2026-11-30",
+   "title": "Check a business idea in 2 minutes",
+   "summary": "Risks, costs and a cheap 1-day test for your idea",
+   "category": "Side hustles",
+   "reel": "https://www.instagram.com/reel/DgYiezrItGr/",
+   "reel_title": "A prompt that checks a business idea in 2 minutes",
+   "prompt": "Act as a practical business advisor. Check this business idea: [your idea] for [your customer] with a budget of [your budget]. Give me: 1) the 3 biggest risks, 2) a realistic startup cost range, 3) 3 competitors or types of competitor, 4) one cheap test I can run in 1 day, 5) a verdict: test, change or skip. Use simple English and say when you are unsure of a fact or fee.",
+   "examples": {
+    "your idea": "dog walking",
+    "your customer": "busy renters",
+    "your budget": "$100"
+   },
+   "then": [
+    "Now rewrite the idea to fix the biggest risk and give me a new 1-day test."
+   ],
+   "tip": "Add your city and budget so the costs and competition match your area.",
+   "media_id": "18150280462570992"
+  },
   {
    "id": "stress-test-your-plan-to-quit-1129",
    "date": "2026-11-29",
