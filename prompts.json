@@ -1,6 +1,26 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "prompts": [
+  {
+   "id": "plan-a-30-day-side-hustle-in-1-paste-1202",
+   "date": "2026-12-02",
+   "title": "Plan a 30-day side hustle in 1 paste",
+   "summary": "A week-by-week 30-day plan with 1 public brand lesson per week",
+   "category": "Side hustles",
+   "reel": "https://www.instagram.com/reel/DgcAs8lgZCO/",
+   "reel_title": "30-day side hustle plan",
+   "prompt": "Plan a 30-day side hustle for someone with [your skill] and [hours a week] to spare, with a budget under [budget]. Give me a week-by-week plan with daily tasks, one clear offer, and a realistic price range. Each week, add one public lesson from a well-known brand's early days. Say when you're unsure of a fact, fee or date, and don't promise any income.",
+   "examples": {
+    "your skill": "video editing",
+    "hours a week": "5 hours a week",
+    "budget": "$50"
+   },
+   "then": [
+    "Turn week 1 into a day-by-day checklist I can tick off."
+   ],
+   "tip": "Check each brand fact yourself before you rely on it.",
+   "media_id": "18101037653109845"
+  },
   {
    "id": "check-a-business-idea-in-2-minutes-1130",
    "date": "2026-11-30",
