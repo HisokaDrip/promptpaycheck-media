@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "prompts": [
+  {
+   "id": "review-your-resume-like-a-recruiter-1203",
+   "date": "2026-12-03",
+   "title": "Review your resume like a recruiter",
+   "summary": "A score, 3 fixes and 3 rewritten bullets for the job you want",
+   "category": "Freelance",
+   "reel": "https://www.instagram.com/reel/DgfGRhOvGkE/",
+   "reel_title": "AI resume review like a recruiter",
+   "prompt": "Act as a recruiter who screens resumes for [job title] roles. Review my resume below. Give a score out of 10, the 3 biggest fixes, missing keywords, and 3 bullets rewritten with numbers. Do not invent facts: use [number] where I need to add one. Tell me if you are unsure about any hiring norm. Resume: [paste resume]",
+   "examples": {
+    "job title": "junior marketer",
+    "number": "paste your resume text here"
+   },
+   "then": [
+    "Now rewrite my top 3 bullets using these fixes, keeping every fact true."
+   ],
+   "tip": "Delete your phone number and home address before pasting your resume.",
+   "media_id": "18045887573782288"
+  },
   {
    "id": "plan-a-30-day-side-hustle-in-1-paste-1202",
    "date": "2026-12-02",
