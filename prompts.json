@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "prompts": [
+  {
+   "id": "7-day-meal-plan-on-a-50-budget-1204",
+   "date": "2026-12-04",
+   "title": "7-day meal plan on a $50 budget",
+   "summary": "7 days of meals, a shopping list and price estimates",
+   "category": "Money safety",
+   "reel": "https://www.instagram.com/reel/DgiW0qJPPla/",
+   "reel_title": "7-day meal plan for $50",
+   "prompt": "Make a 7-day meal plan for [budget] for [people and diet]. I shop at [store]. List breakfast, lunch and dinner for each day, reuse ingredients to cut waste, and end with a shopping list with estimated prices. Tell me if a price is a guess and which items I should check in store.",
+   "examples": {
+    "budget": "$50",
+    "people and diet": "1 person, vegetarian",
+    "store": "Aldi"
+   },
+   "then": [
+    "Swap any meal I dislike and update the shopping list."
+   ],
+   "tip": "Prices are estimates, so check your store's prices before you shop.",
+   "media_id": "17930201463204223"
+  },
   {
    "id": "review-your-resume-like-a-recruiter-1203",
    "date": "2026-12-03",
