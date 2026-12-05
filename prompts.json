@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "prompts": [
+  {
+   "id": "write-your-first-newsletter-issue-1205",
+   "date": "2026-12-05",
+   "title": "Write your first newsletter issue",
+   "summary": "A full first issue: subject line, intro, 3 tips and a next step",
+   "category": "Content",
+   "reel": "https://www.instagram.com/reel/Dgk7knZug2y/",
+   "reel_title": "Write your first newsletter issue",
+   "prompt": "Write the first issue of my email newsletter about [topic] for [reader]. Use a [tone] tone. Give me 3 subject line options, a short friendly intro, 3 practical tips with one example each, and one simple next step for the reader. Keep it under 300 words. If you are unsure about a fact, fee or number, say so.",
+   "examples": {
+    "topic": "budgeting basics",
+    "reader": "college students",
+    "tone": "friendly and direct"
+   },
+   "then": [
+    "Now give me 5 more issue ideas on the same topic, one line each."
+   ],
+   "tip": "Edit the draft in your own words and add one real example before you send it.",
+   "media_id": "18172742353482783"
+  },
   {
    "id": "7-day-meal-plan-on-a-50-budget-1204",
    "date": "2026-12-04",
