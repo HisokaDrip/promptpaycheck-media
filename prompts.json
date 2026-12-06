@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "prompts": [
+  {
+   "id": "faceless-or-face-youtube-channel-1206",
+   "date": "2026-12-06",
+   "title": "Faceless or face YouTube channel?",
+   "summary": "Pros, costs and risks of both, plus a 30-day test plan",
+   "category": "Content",
+   "reel": "https://www.instagram.com/reel/DgnfXnlhgxZ/",
+   "reel_title": "Faceless vs personal brand YouTube",
+   "prompt": "Compare a faceless YouTube channel with a personal brand channel in [niche]. I have [budget] to start and [weekly hours] per week. Give pros, costs as ranges, risks, and which suits a beginner. Warn me about courses or tools that promise fast income. End with a 30-day test plan. Say when you're unsure about a fact or fee.",
+   "examples": {
+    "niche": "personal finance",
+    "budget": "$50",
+    "weekly hours": "5 hours"
+   },
+   "then": [
+    "Turn the 30-day test into a week-by-week checklist with 1 video goal per week."
+   ],
+   "tip": "Use your real budget and weekly hours so the costs and plan fit you.",
+   "media_id": "18111690827207979"
+  },
   {
    "id": "write-your-first-newsletter-issue-1205",
    "date": "2026-12-05",
