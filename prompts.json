@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "prompts": [
+  {
+   "id": "calm-reply-to-an-angry-client-1207",
+   "date": "2026-12-07",
+   "title": "Calm reply to an angry client",
+   "summary": "A calm 80-word reply that owns the issue and sets a deadline",
+   "category": "Freelance",
+   "reel": "https://www.instagram.com/reel/Dgqm6HOCL93/",
+   "reel_title": "Reply to an angry client in 30 seconds",
+   "prompt": "Write a calm, professional reply to this angry client message: [client message]. Keep it under 80 words. Acknowledge their frustration, own only what is actually my fault, offer one clear fix by [deadline], and end with one question. No excuses, no blame. If a fact or fee is unclear, ask me instead of guessing.",
+   "examples": {
+    "client message": "Logo is 3 days late and nobody replied",
+    "deadline": "Friday 5pm"
+   },
+   "then": [
+    "Make it shorter and warmer, 3 sentences max."
+   ],
+   "tip": "Read it out loud and fix any facts before you hit send.",
+   "media_id": "17976060963190785"
+  },
   {
    "id": "faceless-or-face-youtube-channel-1206",
    "date": "2026-12-06",
