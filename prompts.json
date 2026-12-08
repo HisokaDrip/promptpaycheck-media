@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "prompts": [
+  {
+   "id": "build-your-monthly-budget-in-2-minutes-1208",
+   "date": "2026-12-08",
+   "title": "Build your monthly budget in 2 minutes",
+   "summary": "A needs, wants and savings split built from your real bills",
+   "category": "Money safety",
+   "reel": "https://www.instagram.com/reel/Dgs_vDihrRQ/",
+   "reel_title": "Monthly budget in 2 minutes",
+   "prompt": "Act as a careful budgeting coach. My monthly income after tax is [monthly income]. My fixed bills are [your bills]. My main goal is [savings goal]. Build a monthly budget split into needs, wants and savings, with a dollar amount on every line. Flag any category that looks too high, and say when you are unsure of a number or fee.",
+   "examples": {
+    "monthly income": "$2,400 after tax",
+    "your bills": "rent $900, bus $60, phone $35",
+    "savings goal": "build a $1,000 buffer"
+   },
+   "then": [
+    "Now cut my wants by 10% and show me the new totals."
+   ],
+   "tip": "Check your last bank statement for real spending before you paste your numbers.",
+   "media_id": "18114441812242799"
+  },
   {
    "id": "calm-reply-to-an-angry-client-1207",
    "date": "2026-12-07",
