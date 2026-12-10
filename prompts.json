@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "prompts": [
+  {
+   "id": "learn-a-freelance-skill-in-30-days-1210",
+   "date": "2026-12-10",
+   "title": "Learn a freelance skill in 30 days",
+   "summary": "A 30-day daily plan with a sample project and first pitch steps",
+   "category": "Freelance",
+   "reel": "https://www.instagram.com/reel/Dgv3grIBqtB/",
+   "reel_title": "Learn a freelance skill in 30 days",
+   "prompt": "Act as a skills coach. Build a 30-day plan for me to learn [skill] well enough to start freelancing. I can study [daily time] a day and my budget is $0. Give me weekly goals, a daily task list, free resources to use, and 1 portfolio sample to build. End with how to pitch my first 5 clients. Say when you're unsure of a fact or a typical fee.",
+   "examples": {
+    "skill": "email copywriting",
+    "daily time": "45 minutes"
+   },
+   "then": [
+    "Turn week 1 into a day-by-day checklist I can tick off."
+   ],
+   "tip": "Be honest about your daily time. A plan you can keep beats a big one you drop.",
+   "media_id": "18114850601210306"
+  },
   {
    "id": "build-your-monthly-budget-in-2-minutes-1208",
    "date": "2026-12-08",
