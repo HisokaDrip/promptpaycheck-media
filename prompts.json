@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "prompts": [
+  {
+   "id": "write-your-about-page-in-60-seconds-1211",
+   "date": "2026-12-11",
+   "title": "Write your About page in 60 seconds",
+   "summary": "A headline, intro, 3 services and a next step for your About page",
+   "category": "Freelance",
+   "reel": "https://www.instagram.com/reel/DgytxiEAj4h/",
+   "reel_title": "About page prompt in 60 seconds",
+   "prompt": "Write an About page for me. I'm a [your skill] who helps [your audience]. Use a [your tone] tone and keep it under 200 words. Give me: 1 headline, a short intro, 3 things I can help with, a 1-sentence story I can fill in (mark it ADD DETAIL), and a clear next step. Don't invent results, client names or facts. Tell me if you're unsure about anything.",
+   "examples": {
+    "your skill": "logo designer",
+    "your audience": "local cafes",
+    "your tone": "friendly and simple"
+   },
+   "then": [
+    "Now rewrite it in first person for my LinkedIn summary in 100 words."
+   ],
+   "tip": "Add one true detail, like your years of experience, before you publish.",
+   "media_id": "18141777913794894"
+  },
   {
    "id": "learn-a-freelance-skill-in-30-days-1210",
    "date": "2026-12-10",
