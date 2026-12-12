@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "prompts": [
+  {
+   "id": "turn-an-article-into-5-slides-1212",
+   "date": "2026-12-12",
+   "title": "Turn an article into 5 slides",
+   "summary": "A 5-slide carousel with titles, short text and a closing recap",
+   "category": "Content",
+   "reel": "https://www.instagram.com/reel/Dg1SbSaBmQ0/",
+   "reel_title": "Turn an article into a 5-slide carousel",
+   "prompt": "Turn the article I paste below into a 5-slide Instagram carousel about [article topic] for [audience]. For each slide give a title under 6 words and 1-2 short lines of text. Slide 1 is the hook, slide 5 is a recap with 1 action. Use only ideas from the article, and tell me if anything is unclear or missing. Article: [your article text]",
+   "examples": {
+    "article topic": "small daily habits",
+    "audience": "busy students",
+    "your article text": "the full text of your article"
+   },
+   "then": [
+    "Now write a 2-line caption for this carousel with 3 search keywords."
+   ],
+   "tip": "Keep each slide under 25 words so the text stays easy to read on a phone.",
+   "media_id": "18104108864451449"
+  },
   {
    "id": "write-your-about-page-in-60-seconds-1211",
    "date": "2026-12-11",
