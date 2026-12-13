@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "prompts": [
+  {
+   "id": "plan-a-2-hour-digital-product-1213",
+   "date": "2026-12-13",
+   "title": "Plan a 2-hour digital product",
+   "summary": "A 2-hour product plan with price range, fees and start cost",
+   "category": "Digital products",
+   "reel": "https://www.instagram.com/reel/Dg3uKHhB-M8/",
+   "reel_title": "2-hour digital product plan with fees checked",
+   "prompt": "Plan a digital product I can make in 2 hours using [your skill] for [your audience]. My budget is [budget]. Give me 3 ideas, then pick the best one with an outline, a price range, the platform fees and costs I should expect, and a simple refund policy. If you are not sure about a fee, say so and tell me where to check.",
+   "examples": {
+    "your skill": "meal prepping",
+    "your audience": "busy students",
+    "budget": "$20"
+   },
+   "then": [
+    "Write the product page description for the best idea in 120 words."
+   ],
+   "tip": "Check the platform's current fee page before you set your price.",
+   "media_id": "17882625474566045"
+  },
   {
    "id": "turn-an-article-into-5-slides-1212",
    "date": "2026-12-12",
