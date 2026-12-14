@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "prompts": [
+  {
+   "id": "explain-any-contract-in-plain-english-1214",
+   "date": "2026-12-14",
+   "title": "Explain any contract in plain English",
+   "summary": "Duties, payments, deadlines and red flags in plain English",
+   "category": "Money safety",
+   "reel": "https://www.instagram.com/reel/Dg6Rq6uBmWG/",
+   "reel_title": "Explain any contract in plain English",
+   "prompt": "Explain this [contract type] in plain English. I am a [your role]. Use simple words, no legal jargon. List: 1) what I must do and by when, 2) what I get paid and when, 3) how either side can cancel, 4) red flags or unfair terms. Say if a clause is unclear or you are unsure. Here is the text: [paste contract text]",
+   "examples": {
+    "contract type": "freelance design contract",
+    "your role": "freelance designer",
+    "paste contract text": "paste the full text here"
+   },
+   "then": [
+    "Rewrite the top red flag as a polite email asking for a change."
+   ],
+   "tip": "Remove names, addresses and bank details before pasting. AI is not a lawyer, so ask a pro for big deals.",
+   "media_id": "18120906899601919"
+  },
   {
    "id": "plan-a-2-hour-digital-product-1213",
    "date": "2026-12-13",
