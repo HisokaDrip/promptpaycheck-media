@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "prompts": [
+  {
+   "id": "compare-3-side-hustles-side-by-side-1215",
+   "date": "2026-12-15",
+   "title": "Compare 3 side hustles side by side",
+   "summary": "Cost, fees, risks and time to first sale for 3 ideas in one table",
+   "category": "Side hustles",
+   "reel": "https://www.instagram.com/reel/Dg9dujDSMce/",
+   "reel_title": "Compare 3 side hustles with 1 prompt",
+   "prompt": "Compare these 3 side hustles in a table: [3 ideas]. My starting budget is [budget] and I can spare [hours per week]. For each, show startup cost, platform fees, main risks or common scams, and a realistic time to a first sale. Then name the lowest-risk option for my budget. Say when you are not sure of a fee or number, and tell me to check the platform's current fees.",
+   "examples": {
+    "3 ideas": "Etsy, tutoring, resale",
+    "budget": "$100",
+    "hours per week": "5 hours per week"
+   },
+   "then": [
+    "Give me a 7-day test plan for the lowest-risk one."
+   ],
+   "tip": "Check fees on each platform's own site before you spend anything.",
+   "media_id": "18431495974152543"
+  },
   {
    "id": "explain-any-contract-in-plain-english-1214",
    "date": "2026-12-14",
