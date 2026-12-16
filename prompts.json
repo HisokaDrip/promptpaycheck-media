@@ -21,6 +21,25 @@
    "media_id": "18664883569037283"
   },
   {
+   "id": "plan-your-week-in-5-minutes-1216",
+   "date": "2026-12-16",
+   "title": "Plan your week in 5 minutes",
+   "summary": "3 ranked priorities and a day-by-day plan that fits your hours",
+   "category": "Side hustles",
+   "reel": "https://www.instagram.com/reel/DhBYtqwBd4U/",
+   "reel_title": "Plan your week in 5 minutes",
+   "prompt": "Plan my week like a small business with one clear goal. I have [time] available for my side business and my main goal is [goal]. Give me 3 priorities ranked by impact, a day-by-day schedule with time estimates, and 1 buffer block. Keep the total within my time. Ask me 1 question if my goal is unclear, and say when an estimate is a guess.",
+   "examples": {
+    "time": "6 hours",
+    "goal": "get my first client"
+   },
+   "then": [
+    "Shorten it to the 1 priority I must finish by Wednesday."
+   ],
+   "tip": "Run it every Sunday and paste last week's unfinished tasks into the next one.",
+   "media_id": "17996490764858008"
+  },
+  {
    "id": "compare-3-side-hustles-side-by-side-1215",
    "date": "2026-12-15",
    "title": "Compare 3 side hustles side by side",
