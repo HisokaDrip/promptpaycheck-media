@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "prompts": [
+  {
+   "id": "turn-reviews-into-product-ideas-1216",
+   "date": "2026-12-16",
+   "title": "Turn reviews into product ideas",
+   "summary": "3 complaints and 3 product ideas pulled from your reviews",
+   "category": "Side hustles",
+   "reel": "https://www.instagram.com/reel/Dg_w_12MJ8K/",
+   "reel_title": "Turn customer reviews into product ideas",
+   "prompt": "Here are customer reviews of [product]: [paste reviews]. Group them into the top 3 complaints and top 3 things people love, with how often each appears. Then suggest 1 product idea for each complaint, the type of buyer it suits, and a low-cost way to test it. Say when you are not sure, or when there are too few reviews to tell.",
+   "examples": {
+    "product": "a yoga mat",
+    "paste reviews": "20-50 reviews pasted as text"
+   },
+   "then": [
+    "Rank the 3 ideas by cost to test, cheapest first."
+   ],
+   "tip": "Use reviews you have access to, like your own shop. 20+ reviews give better results.",
+   "media_id": "18664883569037283"
+  },
   {
    "id": "compare-3-side-hustles-side-by-side-1215",
    "date": "2026-12-15",
