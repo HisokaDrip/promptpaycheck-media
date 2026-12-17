@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "prompts": [
+  {
+   "id": "plan-30-days-of-pinterest-pins-1217",
+   "date": "2026-12-17",
+   "title": "Plan 30 days of Pinterest pins",
+   "summary": "30 pin titles, image ideas and keywords for your niche",
+   "category": "Digital products",
+   "reel": "https://www.instagram.com/reel/DhDlWeUBihX/",
+   "reel_title": "30 days of Pinterest pin ideas",
+   "prompt": "Act as a Pinterest content planner. Write 30 days of pin ideas for [niche] promoting [product] to [audience]. For each day give: a pin title under 100 characters, an image idea, a search keyword and a short description. Mix how-to, list and problem-solving pins. Say if you are unsure about any Pinterest rule or limit.",
+   "examples": {
+    "niche": "budget meal prep",
+    "product": "a $9 meal planner PDF",
+    "audience": "busy students"
+   },
+   "then": [
+    "Turn days 1-5 into short text overlays I can copy into Canva."
+   ],
+   "tip": "Check Pinterest Trends for your niche keywords before you design the pins.",
+   "media_id": "18109524425640847"
+  },
   {
    "id": "turn-reviews-into-product-ideas-1216",
    "date": "2026-12-16",
