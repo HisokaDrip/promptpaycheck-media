@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "prompts": [
+  {
+   "id": "write-your-first-fiverr-gig-with-ai-1218",
+   "date": "2026-12-18",
+   "title": "Write your first Fiverr gig with AI",
+   "summary": "A gig title, description and 3 priced packages you can edit",
+   "category": "Freelance",
+   "reel": "https://www.instagram.com/reel/DhGIqOQBGyi/",
+   "reel_title": "Write a Fiverr gig with AI",
+   "prompt": "Write a Fiverr gig for [your skill] aimed at [buyer type]. Give me: 1) a gig title under 80 characters, 2) a short description in plain English, 3) Basic, Standard and Premium packages with realistic price ranges and what each includes, 4) 5 search tags. No hype words. Tell me if you are unsure about any current Fiverr fee or limit.",
+   "examples": {
+    "your skill": "logo design",
+    "buyer type": "small cafes"
+   },
+   "then": [
+    "Rewrite the description for a buyer who has never hired a freelancer before."
+   ],
+   "tip": "Check Fiverr's current gig rules and fees before you publish.",
+   "media_id": "17998795809096267"
+  },
   {
    "id": "plan-30-days-of-pinterest-pins-1217",
    "date": "2026-12-17",
