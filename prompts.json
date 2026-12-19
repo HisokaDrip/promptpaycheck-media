@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "prompts": [
+  {
+   "id": "build-a-2-minute-money-habit-1219",
+   "date": "2026-12-19",
+   "title": "Build a 2-minute money habit",
+   "summary": "A 14-day habit plan that fits the routine you already have",
+   "category": "Money safety",
+   "reel": "https://www.instagram.com/reel/DhIoa7eA7VX/",
+   "reel_title": "2-minute daily money habit",
+   "prompt": "Build a daily habit that takes 2 minutes or less to help me [your goal]. It must happen right after [current habit]. My biggest obstacle is [your obstacle]. Give me a 14-day plan in 3 phases, one action per day, plus a rule for what to do if I miss a day. Say so if any advice depends on my country or bank.",
+   "examples": {
+    "your goal": "save money",
+    "current habit": "morning coffee",
+    "your obstacle": "I forget by evening"
+   },
+   "then": [
+    "Make the plan easier: shrink each day's action to 30 seconds."
+   ],
+   "tip": "Pick a habit you already do daily, like brushing teeth or making coffee, as your anchor.",
+   "media_id": "18129006416314565"
+  },
   {
    "id": "write-your-first-fiverr-gig-with-ai-1218",
    "date": "2026-12-18",
