@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "prompts": [
+  {
+   "id": "check-a-suspicious-text-in-10-seconds-1220",
+   "date": "2026-12-20",
+   "title": "Check a suspicious text in 10 seconds",
+   "summary": "Red flags, a 1-10 risk score and safe next steps for any message",
+   "category": "Money safety",
+   "reel": "https://www.instagram.com/reel/DhLO9IpyAVO/",
+   "reel_title": "Check a suspicious text with AI",
+   "prompt": "Act as a fraud-awareness helper. I received this [where it came from]. Message: [paste the message]. List the red flags, give a scam risk score from 1 to 10, and explain why in plain English. Then give me 3 safe steps to check if it is real without using any link in it. Say when you are not sure.",
+   "examples": {
+    "where it came from": "text message",
+    "paste the message": "Parcel held. Pay $1.99 fee at link"
+   },
+   "then": [
+    "Show me how to report this scam in my country: US, UK, Canada or Australia."
+   ],
+   "tip": "Remove names, passwords, card numbers and account numbers before you paste anything into an AI chat.",
+   "media_id": "18117044774082072"
+  },
   {
    "id": "build-a-2-minute-money-habit-1219",
    "date": "2026-12-19",
