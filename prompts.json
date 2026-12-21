@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "prompts": [
+  {
+   "id": "find-3-ai-services-to-sell-locally-1221",
+   "date": "2026-12-21",
+   "title": "Find 3 AI services to sell locally",
+   "summary": "3 AI-assisted services for a local business, with tools and prices",
+   "category": "Freelance",
+   "reel": "https://www.instagram.com/reel/DhOP0XTuX1j/",
+   "reel_title": "Find AI services local shops would pay for",
+   "prompt": "I'm a beginner who wants to offer AI-assisted services to a [business type] in [city]. My skills: [your skill]. Suggest 3 services I could offer. For each, give: what I deliver, the free or low-cost tool I'd use, the time it takes, and a typical price range. Say if you're unsure about any price. End by telling me which one is easiest to start with.",
+   "examples": {
+    "business type": "dental clinic",
+    "city": "Austin, Texas",
+    "your skill": "writing and Canva"
+   },
+   "then": [
+    "Write a 3-sentence message offering service #1, with a free sample."
+   ],
+   "tip": "Check similar listings on Upwork or Fiverr before you quote any price.",
+   "media_id": "17907679956370997"
+  },
   {
    "id": "check-a-suspicious-text-in-10-seconds-1220",
    "date": "2026-12-20",
