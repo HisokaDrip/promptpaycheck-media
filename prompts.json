@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "prompts": [
+  {
+   "id": "copy-a-famous-brand-s-pricing-trick-1223",
+   "date": "2026-12-23",
+   "title": "Copy a famous brand's pricing trick",
+   "summary": "A big brand's pricing tactic, adapted to your small business",
+   "category": "Side hustles",
+   "reel": "https://www.instagram.com/reel/DhTHQ9rTBsC/",
+   "reel_title": "Copy a famous brand's pricing trick",
+   "prompt": "Explain how [brand] uses a loss leader or low-price entry item, using only public facts. Say if you are unsure of any price or date. Then adapt the idea for my [business] with a budget of [budget]: suggest 1 low-price entry item, a price range, 1 higher-priced item to pair it with, and 1 number to track for 14 days. Keep it simple.",
+   "examples": {
+    "brand": "Costco",
+    "business": "small candle shop",
+    "budget": "$100 to start"
+   },
+   "then": [
+    "Now write a 2-sentence product page text for the entry item."
+   ],
+   "tip": "Check the brand's current prices on its own website before you copy the idea.",
+   "media_id": "18125691241989662"
+  },
   {
    "id": "rank-your-debts-in-60-seconds-1222",
    "date": "2026-12-22",
