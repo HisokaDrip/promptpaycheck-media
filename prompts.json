@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "prompts": [
+  {
+   "id": "etsy-title-and-tags-in-60-seconds-1224",
+   "date": "2026-12-24",
+   "title": "Etsy title and tags in 60 seconds",
+   "summary": "1 Etsy title and 13 tag ideas to test in Etsy search",
+   "category": "Digital products",
+   "reel": "https://www.instagram.com/reel/DhVr9JZo-Sy/",
+   "reel_title": "Etsy title and tags for a printable",
+   "prompt": "Act as an Etsy SEO helper. Write 1 listing title under 140 characters and 13 tags of up to 20 characters each for my [product], made for [buyer]. I will sell it as a [file type]. Put the most important words first and don't repeat the same word in every tag. Tell me which tags you are unsure about, since you can't see real search data.",
+   "examples": {
+    "product": "budget planner",
+    "buyer": "college students",
+    "file type": "printable PDF"
+   },
+   "then": [
+    "Now write a 5-line description that uses the top 3 tags naturally."
+   ],
+   "tip": "AI can't see Etsy search data, so test each tag in Etsy's search bar before you list.",
+   "media_id": "18138919102684468"
+  },
   {
    "id": "copy-a-famous-brand-s-pricing-trick-1223",
    "date": "2026-12-23",
