@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "prompts": [
+  {
+   "id": "fix-a-messy-spreadsheet-in-60-seconds-1225",
+   "date": "2026-12-25",
+   "title": "Fix a messy spreadsheet in 60 seconds",
+   "summary": "A working formula, a plain explanation and a 3-row test",
+   "category": "Freelance",
+   "reel": "https://www.instagram.com/reel/DhYQxZEhdA4/",
+   "reel_title": "Fix messy spreadsheets with AI",
+   "prompt": "Act as a spreadsheet expert. I use [tool] and my problem is: [problem]. Here is one example row: [example row]. Write one formula that fixes it and tell me which cell to paste it in. Explain each part in plain English, then show a test with 3 sample rows. If the fix depends on my layout or differs between apps, say so and ask me.",
+   "examples": {
+    "tool": "Google Sheets",
+    "problem": "full names in one cell",
+    "example row": "Sam Lee, New York"
+   },
+   "then": [
+    "Now show me how to apply the same fix to a whole column of 500 rows."
+   ],
+   "tip": "Test on 3 copied rows first, and remove any private data before pasting.",
+   "media_id": "18179461078522231"
+  },
   {
    "id": "etsy-title-and-tags-in-60-seconds-1224",
    "date": "2026-12-24",
