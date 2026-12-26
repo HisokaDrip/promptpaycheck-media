@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "prompts": [
+  {
+   "id": "run-a-calm-10-minute-money-chat-1226",
+   "date": "2026-12-26",
+   "title": "Run a calm 10-minute money chat",
+   "summary": "A timed 10-minute agenda to talk money without a fight",
+   "category": "Money safety",
+   "reel": "https://www.instagram.com/reel/DhavAjQBSbo/",
+   "reel_title": "10-minute family money chat",
+   "prompt": "Write a 10-minute money chat agenda for [who]. Our goal is: [goal]. A sticking point is: [sticking point]. Give a minute-by-minute plan with a calm opening line, 3 questions to ask, and 1 small action to agree on. Keep it blame-free and simple. Say if you are unsure of any fact or figure, and stick to general ideas, not personal financial advice.",
+   "examples": {
+    "who": "me and my partner",
+    "goal": "save for a holiday",
+    "sticking point": "we disagree on spending"
+   },
+   "then": [
+    "Now turn the agreed action into a one-line reminder we can both keep on our phones."
+   ],
+   "tip": "Hold it at the same time each month, away from bill emails and other stress.",
+   "media_id": "18136668559701868"
+  },
   {
    "id": "fix-a-messy-spreadsheet-in-60-seconds-1225",
    "date": "2026-12-25",
