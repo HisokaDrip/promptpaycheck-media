@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "prompts": [
+  {
+   "id": "find-forgotten-subscriptions-fast-1227",
+   "date": "2026-12-27",
+   "title": "Find forgotten subscriptions fast",
+   "summary": "Recurring charges listed, totalled and ranked by what to cancel",
+   "category": "Money safety",
+   "reel": "https://www.instagram.com/reel/DhdZDvMsLLk/",
+   "reel_title": "Find forgotten subscriptions",
+   "prompt": "Here are lines from my bank statement: [statement lines]. Find every recurring charge, group repeats, and total them per month. Rank which ones to cancel first based on my goal: [your goal]. Mark anything that looks unfamiliar, and say clearly if you're unsure whether a charge is recurring.",
+   "examples": {
+    "statement lines": "Gym 29.99, Cloud 9.99, Stream 7.99",
+    "your goal": "cut $40 from monthly spending"
+   },
+   "then": [
+    "Now write a short cancellation message for the first charge on your list."
+   ],
+   "tip": "Delete your name, card and account numbers before pasting. Confirm each charge in your bank app.",
+   "media_id": "18124321118469294"
+  },
   {
    "id": "run-a-calm-10-minute-money-chat-1226",
    "date": "2026-12-26",
