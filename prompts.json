@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "prompts": [
+  {
+   "id": "pick-3-free-ai-tools-in-60-seconds-1228",
+   "date": "2026-12-28",
+   "title": "Pick 3 free AI tools in 60 seconds",
+   "summary": "3 free AI tools for your side hustle, plus a weekly time plan",
+   "category": "Side hustles",
+   "reel": "https://www.instagram.com/reel/DhgXPOtJTZO/",
+   "reel_title": "Pick 3 free AI tools for your side hustle",
+   "prompt": "I want to start [side hustle] and I have [hours] a week. Pick 3 well-known AI tools with a free plan that fit it. For each tool, give its job, what the free plan limits, and one task to do first. Then give a weekly time plan that adds up to my hours. Say when you are not sure about a current limit or fee.",
+   "examples": {
+    "side hustle": "Etsy printables",
+    "hours": "5 hours"
+   },
+   "then": [
+    "Now turn the plan into a day-by-day checklist for my first week."
+   ],
+   "tip": "Check each tool's pricing page, because free limits change often.",
+   "media_id": "17926071336496180"
+  },
   {
    "id": "find-forgotten-subscriptions-fast-1227",
    "date": "2026-12-27",
