@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "prompts": [
+  {
+   "id": "build-a-500-emergency-fund-plan-1229",
+   "date": "2026-12-29",
+   "title": "Build a $500 emergency fund plan",
+   "summary": "A monthly saving plan, 3 costs to cut and where to keep the cash",
+   "category": "Money safety",
+   "reel": "https://www.instagram.com/reel/DhioumwismM/",
+   "reel_title": "$500 emergency fund plan",
+   "prompt": "Make a plan to save [amount] in [months] on a small income. First ask me up to 3 questions about my monthly spending. Then give me a monthly target, 3 costs I could cut, and the type of account to keep it in. Tell me if you're unsure about any fee or rule.",
+   "examples": {
+    "amount": "$500",
+    "months": "6 months"
+   },
+   "then": [
+    "Turn the plan into a month-by-month checklist I can tick off."
+   ],
+   "tip": "Use real numbers from last month's bank statement when the AI asks about spending.",
+   "media_id": "18026238065728868"
+  },
   {
    "id": "pick-3-free-ai-tools-in-60-seconds-1228",
    "date": "2026-12-28",
