@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "prompts": [
+  {
+   "id": "copy-a-famous-brand-s-first-move-1230",
+   "date": "2026-12-30",
+   "title": "Copy a famous brand's first move",
+   "summary": "A 1-weekend test for your idea, based on a brand's early days",
+   "category": "Side hustles",
+   "reel": "https://www.instagram.com/reel/DhlLoLRIDYj/",
+   "reel_title": "Copy a famous brand's first move",
+   "prompt": "Use only public facts. Explain how [brand] started small and what its first test was. If you are not sure of a fact or date, say so. Then turn that lesson into a 1-weekend, low-cost test for my [your idea]. Give me the lesson, 3 steps, a budget under [budget], and one sign the test worked.",
+   "examples": {
+    "brand": "Airbnb",
+    "your idea": "pet-sitting idea",
+    "budget": "$20"
+   },
+   "then": [
+    "Now write the message I would send to my first 3 possible customers."
+   ],
+   "tip": "Pick a brand you know well so you can spot any facts the AI gets wrong.",
+   "media_id": "18292985503295648"
+  },
   {
    "id": "build-a-500-emergency-fund-plan-1229",
    "date": "2026-12-29",
