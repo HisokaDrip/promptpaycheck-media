@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "prompts": [
+  {
+   "id": "outline-a-10-page-pdf-guide-fast-1231",
+   "date": "2026-12-31",
+   "title": "Outline a 10-page PDF guide fast",
+   "summary": "A 10-page guide outline with titles, key points and exercises",
+   "category": "Digital products",
+   "reel": "https://www.instagram.com/reel/Dhnx9yQxr4D/",
+   "reel_title": "10-page PDF guide outline",
+   "prompt": "Outline a 10-page PDF guide for [audience] who want to [goal]. Give each page a title, one key point and one example or exercise. Suggest a guide title and a realistic price range, and say if you're not sure about a fact or fee. Keep the language simple for beginners.",
+   "examples": {
+    "audience": "new dog owners",
+    "goal": "stop leash pulling"
+   },
+   "then": [
+    "Now write page 1 in about 150 words, in a friendly tone."
+   ],
+   "tip": "Check every fact yourself before you sell the guide to anyone.",
+   "media_id": "17897030250687293"
+  },
   {
    "id": "copy-a-famous-brand-s-first-move-1230",
    "date": "2026-12-30",
