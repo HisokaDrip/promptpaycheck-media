@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "prompts": [
+  {
+   "id": "turn-a-voice-memo-into-5-posts-0101",
+   "date": "2027-01-01",
+   "title": "Turn a voice memo into 5 posts",
+   "summary": "5 ready-to-post captions in your own voice from one memo",
+   "category": "Content",
+   "reel": "https://www.instagram.com/reel/DhqYShLtW5j/",
+   "reel_title": "Turn a voice memo into 5 posts",
+   "prompt": "I will send you the transcript of a voice memo about [topic]. Turn it into 5 Instagram captions for [audience]. Keep my casual voice, start each caption with a strong first line, and use only ideas from the memo. Flag anything you are unsure about or that needs a fact check. Wait for my transcript before you write.",
+   "examples": {
+    "topic": "dog training",
+    "audience": "new puppy owners"
+   },
+   "then": [
+    "Here is my transcript:"
+   ],
+   "tip": "Use your phone's voice memo transcript, then edit each caption so it sounds like you before posting.",
+   "media_id": "17894790030690696"
+  },
   {
    "id": "outline-a-10-page-pdf-guide-fast-1231",
    "date": "2026-12-31",
